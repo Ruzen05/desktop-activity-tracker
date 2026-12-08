@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.whl
+
+# Virtual environments & uv
+.venv/
+venv/
+ENV/
+.uv-cache/
+
+# Testing & linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment & local databases
+.env
+.env.local
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Generated artifacts
+charts_out/
+reports/
+*.png
+*.md.out
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
